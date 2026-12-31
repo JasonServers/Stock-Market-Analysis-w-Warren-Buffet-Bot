@@ -53,7 +53,7 @@ www.yalamanstockmarket.com {
 #  yalamanbaby.com can work on this VPS, since warren-caddy is the only
 #  process holding ports 80/443.
 #
-#  Repo: https://github.com/jason52388/YalamanBaby
+#  Repo: https://github.com/JasonServers/YalamanBaby
 #  DNS:  yalamanbaby.com AND www.yalamanbaby.com both -> 177.7.58.66
 # ─────────────────────────────────────────────────────────────
 

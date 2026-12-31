@@ -28,7 +28,7 @@ log = logging.getLogger(__name__)
 # Default SEC User-Agent when none is configured. SEC asks for a descriptive
 # string with a contact; override via the SEC_USER_AGENT env var to use your own.
 _DEFAULT_SEC_USER_AGENT = (
-    "warren-bot/1.0 (+https://github.com/jason52388/stock-market-analysis-w-warren-buffet-bot)"
+    "warren-bot/1.0 (+https://github.com/JasonServers/stock-market-analysis-w-warren-buffet-bot)"
 )
 
 # Per-flag ranking penalty (points off the 0-100 score), capped per pick.
