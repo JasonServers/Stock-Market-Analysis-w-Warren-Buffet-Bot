@@ -63,7 +63,7 @@ jobs:
           script: |
             set -euo pipefail
 
-            REPO="https://github.com/jason52388/Stock-Market-Analysis-w-Warren-Buffet-Bot.git"
+            REPO="https://github.com/JasonServers/Stock-Market-Analysis-w-Warren-Buffet-Bot.git"
             DIR="${{ secrets.VPS_PATH }}"
 
             # Ensure a clean clone exists at DIR. If it's missing or isn't a git
